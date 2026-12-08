@@ -5,20 +5,31 @@
  "world_x0": 27391655.56849294,
  "world_y0": 14611984.488288287,
  "north_west": [
-  22.618918316250216,
-  113.88058199457703
+  22.708749117499103,
+  113.880582
  ],
  "south_east": [
-  22.522026946976737,
-  114.02037872843323
+  22.522027,
+  114.11768199322296
  ],
  "datum_note": "Google road map in China: GCJ-02 (to check against one phone GPS point)",
  "tiles": {
   "min_zoom": 12,
   "max_zoom": 17,
   "format": "webp",
-  "tile_count": 2768,
-  "total_mb": 13.3
+  "tile_count": 4322,
+  "total_mb": 21.0,
+  "note": "12-16 shot per zoom (readable labels), 17 = first area only"
  },
- "made": "2026-12-08"
+ "made": "2026-12-09",
+ "z17": [
+  [
+   22.618918316250216,
+   113.88058199457703
+  ],
+  [
+   22.522026946976737,
+   114.02037872843323
+  ]
+ ]
 }
